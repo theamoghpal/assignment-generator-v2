@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Generator - AI-Powered Document Creation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <h1>📝 AssignmentAI</h1>
+            </div>
+            <nav>
+                <button class="nav-btn">About</button>
+                <button class="nav-btn">Pricing</button>
+                <button class="nav-btn primary">Sign Up</button>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="hero-title">
+                Writing, <span class="highlight">Perfected.</span>
+            </h1>
+            <h2 class="hero-subtitle">Generate Professional Assignments with AI</h2>
+            <p class="hero-description">
+                Turn your ideas into well-structured documents instantly.
+            </p>
+        </section>
+
+        <!-- Main Content Area -->
+        <section class="main-content">
+            <div class="input-container">
+                <textarea 
+                    id="promptInput" 
+                    class="prompt-input" 
+                    placeholder="Type your assignment prompt here... 
+
+Example: Write a 5-page essay on the impact of climate change on global agriculture"
+                ></textarea>
+                
+                <div class="controls">
+                    <div class="left-controls">
+                        <button id="clearBtn" class="control-btn">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                                <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
+                                <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z"/>
+                            </svg>
+                            Clear
+                        </button>
+                        <span class="word-count" id="wordCount">Words: 0/500</span>
+                    </div>
+                    <button id="generateBtn" class="generate-btn">
+                        <span id="btnText">Generate Document</span>
+                        <span id="btnLoader" class="loader" style="display: none;"></span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Status Messages -->
+            <div id="statusMessage" class="status-message" style="display: none;"></div>
+
+            <!-- Download Section -->
+            <div id="downloadSection" class="download-section" style="display: none;">
+                <div class="download-card">
+                    <div class="success-icon">✓</div>
+                    <h3>Document Generated Successfully!</h3>
+                    <p>Your assignment is ready to download.</p>
+                    <button id="downloadBtn" class="download-btn">
+                        📥 Download Document
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <h2 class="features-title">Generate assignments in three simple steps:</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-number">1</div>
+                    <h3>Enter Your Prompt</h3>
+                    <p>Describe the assignment you need - topic, length, style, and requirements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">2</div>
+                    <h3>AI Generates Content</h3>
+                    <p>Our advanced AI creates well-structured, comprehensive content based on your requirements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-number">3</div>
+                    <h3>Download Your Document</h3>
+                    <p>Get a professionally formatted Word document ready to use or customize.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 AssignmentAI. Powered by OpenAI.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
