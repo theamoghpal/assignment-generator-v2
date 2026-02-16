@@ -94,7 +94,7 @@ def generate():
             references = reference_service.get_references(
                 topic=summary,
                 n_refs=num_references,
-                verify_dois=False  # Set to True for slower but verified DOIs
+                verify_dois=True  # Set to True for slower but verified DOIs
             )
             
             if not references:
